@@ -1,0 +1,1 @@
+This solver is an original TypeScript implementation of Herbert Kociemba's two-phase algorithm, with symmetry reductions in the style of cube20 / Rokicki, written for the make.fun contest. It does not copy make.fun's house baseline or cubejs source.
